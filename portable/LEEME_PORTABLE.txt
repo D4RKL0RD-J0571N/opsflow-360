@@ -1,0 +1,27 @@
+OPSFLOW 360 — LOGISTICS & EWM CONTROL TOWER (VERSION PORTABLE)
+=============================================================================
+
+Tienes dos formas ultra-portables de ejecutar esta aplicacion en cualquier PC
+Windows sin instalar Node.js ni programas adicionales:
+
+OPCION 1 — 1 SOLO ARCHIVO (100% OFFLINE / USB / CORREO)
+-----------------------------------------------------------------------------
+- Haz doble clic directamente en: OpsFlow_360_Portable.html
+- Se abre al instante en Microsoft Edge o Google Chrome.
+- Funciona sin internet: Panel Maestro, Asistente de Hitos, Higiene de Datos,
+  Notificaciones SAP, respaldo .json e Importar/Exportar Excel (.xlsx).
+- Nota: Por seguridad de navegadores, el boton "Sign in with Google" no corre
+  bajo file:// — usa la Opcion 2 cuando quieras sincronizar con Google Sheets.
+
+OPCION 2 — PORTABLE CON GOOGLE SHEETS ACTIVO (SIN INSTALAR NODE.JS)
+-----------------------------------------------------------------------------
+- Haz doble clic en: Abrir_Con_Google_Sheets.bat
+- Inicia un mini servidor local en http://localhost:4173 usando Python o el
+  PowerShell integrado de Windows 10/11 y abre la app automaticamente.
+- Permite sincronizar en vivo con tu hoja de Google Sheets configurada.
+
+RESPALDO ENTRE EQUIPOS
+-----------------------------------------------------------------------------
+- Desde "Higiene y Excel", usa "Descargar Excel (.xlsx)" para generar tu
+  reporte oficial de 3 pestanas o "Exportar respaldo (.json)" para mover tu
+  bitacora completa con historial de cambios a otra computadora.

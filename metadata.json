@@ -1,0 +1,6 @@
+{
+  "name": "OpsFlow 360 — Logistics & EWM Control Tower",
+  "description": "Panel de control logístico 3-Way (Aduana, SAP EWM, Calidad y Cierres Mov 101 / Mov 641) con asistente guiado de hitos, alertas de envejecimiento sin CC, motor de higiene de datos, sincronización con Google Sheets y exportación Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
