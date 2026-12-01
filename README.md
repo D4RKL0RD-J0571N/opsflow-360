@@ -16,11 +16,11 @@
   </p>
 
   <p>
-    <a href="#-key-capabilities">Capabilities</a> •
-    <a href="#-3-way-operational-pipeline">Workflow</a> •
-    <a href="#%EF%B8%8F-system-architecture">Architecture</a> •
-    <a href="#-quick-start">Quick Start</a> •
-    <a href="#-portable-single-file-mode">Portable Mode</a>
+    <a href="#key-capabilities">Capabilities</a> •
+    <a href="#3-way-operational-pipeline">Workflow</a> •
+    <a href="#system-architecture">Architecture</a> •
+    <a href="#quick-start">Quick Start</a> •
+    <a href="#portable-single-file-mode">Portable Mode</a>
   </p>
 </div>
 
@@ -34,7 +34,7 @@ It replaces error-prone manual spreadsheet tracking with a deterministic workflo
 
 ---
 
-## 🚀 Key Capabilities
+## Key Capabilities
 
 | Module | What It Does |
 | :--- | :--- |
@@ -49,7 +49,7 @@ It replaces error-prone manual spreadsheet tracking with a deterministic workflo
 
 ---
 
-## 🔄 3-Way Operational Pipeline
+## 3-Way Operational Pipeline
 
 Every container flows through six deterministic stages, with automatic downstream gating and optional Radar split-shipment tracking:
 
@@ -61,8 +61,8 @@ flowchart LR
     S4 --> S5["5. Receipt Closure\nMov 101"]
     S5 --> S6["6. Dispatch Closure\nMov 641"]
 
-    S4 -.->|"Pending CC Aging"| ALERT["⚠️ Aging Alert\nBlocks Mov 101 & 641"]
-    S2 -.->|"Split Shipment"| RADAR["📡 Radar Cross-Check\nPending Units & Parte B"]
+    S4 -.->|"Pending CC Aging"| ALERT["Aging Alert\nBlocks Mov 101 & 641"]
+    S2 -.->|"Split Shipment"| RADAR["Radar Cross-Check\nPending Units & Parte B"]
 
     classDef stage fill:#0F172A,stroke:#2563EB,stroke-width:2px,color:#F8FAFC;
     classDef warn fill:#451A03,stroke:#F59E0B,stroke-width:2px,color:#FEF3C7;
@@ -75,7 +75,7 @@ flowchart LR
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -113,7 +113,7 @@ flowchart TD
 
 ---
 
-## ⚡ Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -160,7 +160,7 @@ Open `http://localhost:3000` in your browser.
 
 ---
 
-## 🛠️ Available Scripts
+## Available Scripts
 
 | Command | Description |
 | :--- | :--- |
@@ -172,7 +172,7 @@ Open `http://localhost:3000` in your browser.
 
 ---
 
-## 📦 Portable Single-File Mode
+## Portable Single-File Mode
 
 Need to run **OpsFlow 360** on a machine without Node.js?
 
@@ -183,7 +183,7 @@ Need to run **OpsFlow 360** on a machine without Node.js?
 ---
 
 <details>
-<summary><strong>📁 Project Structure</strong></summary>
+<summary><strong>Project Structure</strong></summary>
 
 ```text
 opsflow-360/
