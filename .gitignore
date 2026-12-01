@@ -5,6 +5,7 @@ node_modules/
 build/
 dist/
 dist-portable/
+release/
 public/portable/
 portable/*.html
 *.zip

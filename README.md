@@ -168,7 +168,36 @@ Open `http://localhost:3000` in your browser.
 | `npm run lint` | Runs TypeScript type checking (`tsc --noEmit`) |
 | `npm run build` | Builds production PWA bundle into `dist/` |
 | `npm run build:portable` | Compiles a single self-contained HTML file (`portable/OpsFlow_360_Portable.html`) |
+| `npm run package:release` | Runs typecheck, builds Web/PWA + Portable bundles, and generates versioned ZIPs + `SHA256SUMS.txt` in `release/` |
 | `npm run preview` | Previews the production build locally |
+
+---
+
+## Distribution & Releases
+
+### Automated GitHub Releases
+
+Every push to `main` is verified by **GitHub Actions CI** (`.github/workflows/ci.yml`). Pushing a semantic version tag automatically builds and publishes a **GitHub Release** (`.github/workflows/release.yml`) with four downloadable assets:
+
+- `OpsFlow-360-vX.Y.Z-Portable.zip` — Offline single-file HTML + Windows local launcher (`Abrir_Con_Google_Sheets.bat`) + instructions
+- `OpsFlow-360-vX.Y.Z-Web-PWA.zip` — Production static/PWA bundle ready for any web host or CDN
+- `OpsFlow_360_Portable.html` — Standalone single-file offline application
+- `SHA256SUMS.txt` — SHA-256 verification checksums
+
+To publish a new release:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+### Local Release Packaging
+
+To generate the full `release/` bundle locally:
+
+```bash
+npm run package:release
+```
 
 ---
 

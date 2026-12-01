@@ -7,6 +7,7 @@
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "build:portable": "vite build --config vite.portable.config.ts",
+    "package:release": "node scripts/package-release.mjs",
     "preview": "vite preview",
     "clean": "rm -rf dist dist-portable server.js",
     "lint": "tsc --noEmit"
