@@ -17,10 +17,11 @@
 
   <p>
     <a href="#key-capabilities">Capabilities</a> •
+    <a href="#interface-preview">Interface</a> •
     <a href="#3-way-operational-pipeline">Workflow</a> •
     <a href="#system-architecture">Architecture</a> •
     <a href="#quick-start">Quick Start</a> •
-    <a href="#portable-single-file-mode">Portable Mode</a>
+    <a href="#distribution--releases">Releases</a>
   </p>
 </div>
 
@@ -46,6 +47,41 @@ It replaces error-prone manual spreadsheet tracking with a deterministic workflo
 | **Executive `.xlsx` Export** | Builds a formatted 3-tab Excel workbook (`Dashboard`, `Maestro Contenedores`, `Catalogos`) with live formulas, dropdown validations, and print-ready layout. |
 | **Google Sheets Live Sync** | Optional two-way synchronization via Firebase Google OAuth + Google Sheets API, with local-first persistence. |
 | **PWA & Portable Build** | Works offline as an installable PWA or compiles into a single self-contained HTML file (`OpsFlow_360_Portable.html`). |
+
+---
+
+## Interface Preview
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Control Tower Dashboard</strong><br />
+      Real-time KPIs, 6-stage funnel metrics, and Quality Control aging alerts.
+      <br /><br />
+      <img src="docs/images/screen-dashboard.png" alt="OpsFlow 360 Dashboard" width="100%" />
+    </td>
+    <td width="50%">
+      <strong>Master Container Log</strong><br />
+      3-Way operational tracking across Customs, SAP EWM, QC, Mov 101, and Mov 641.
+      <br /><br />
+      <img src="docs/images/screen-table.png" alt="Master Container Table" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Guided Milestone Wizard</strong><br />
+      Step-by-step milestone updates with SAP reference validation and auto-gating.
+      <br /><br />
+      <img src="docs/images/screen-wizard.png" alt="Guided Milestone Wizard" width="100%" />
+    </td>
+    <td width="50%">
+      <strong>Data Hygiene, Sync & Export</strong><br />
+      Automated hygiene checks, Google Sheets live sync, JSON backup, and Excel export.
+      <br /><br />
+      <img src="docs/images/screen-hygiene.png" alt="Hygiene, Sync and Export" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
